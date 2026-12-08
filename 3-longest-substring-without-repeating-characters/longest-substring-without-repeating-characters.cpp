@@ -11,7 +11,7 @@ public:
                 freq[key] = i;
                 len++;
             } else {
-                idx = max(idx, freq[key] + 1);
+                idx = freq[key] + 1;
                 freq[key] = i;
                 len = i - idx + 1;
             }
